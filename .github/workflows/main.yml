@@ -1,0 +1,10 @@
+# 1. Clona o repositório
+git clone https://github.com
+cd REPOSITORIO
+
+# 2. Lista as tags (versões) disponíveis
+git tag
+
+# 3. Muda para uma versão específica (ex.: v1.2.0)
+git checkout v1.2.0
+
